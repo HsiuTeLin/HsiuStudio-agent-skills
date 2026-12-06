@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "cues": [
+    {"id":"heavy-impact","duration_ms":360,"peak_dbfs":-3,"seed":21,"layers":[
+      {"wave":"sine","duration_ms":340,"freq_hz":136,"end_hz":48,"gain":0.9,"decay":3},
+      {"wave":"noise","duration_ms":145,"gain":0.45,"decay":7,"filter":{"type":"lowpass","hz":850}},
+      {"wave":"triangle","start_ms":10,"duration_ms":115,"freq_hz":260,"end_hz":72,"gain":0.23,"decay":5}]},
+    {"id":"bright-chime","duration_ms":310,"peak_dbfs":-5,"layers":[
+      {"wave":"triangle","duration_ms":150,"freq_hz":523.25,"gain":0.62,"decay":3},
+      {"wave":"sine","start_ms":55,"duration_ms":250,"freq_hz":783.99,"end_hz":1046.5,"gain":0.55,"decay":2.8},
+      {"wave":"sine","start_ms":115,"duration_ms":185,"freq_hz":1567.98,"gain":0.19,"decay":4}]},
+    {"id":"ice-crackle","duration_ms":250,"peak_dbfs":-4,"seed":83,"layers":[
+      {"wave":"noise","duration_ms":80,"gain":0.54,"decay":6,"filter":{"type":"highpass","hz":2300}},
+      {"wave":"triangle","start_ms":12,"duration_ms":190,"freq_hz":1450,"end_hz":460,"gain":0.30,"decay":4},
+      {"wave":"sine","start_ms":37,"duration_ms":160,"freq_hz":2130,"end_hz":1890,"gain":0.22,"decay":5}]}
+  ]
+}

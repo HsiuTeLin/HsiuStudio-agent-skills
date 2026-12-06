@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+demo/
+*.wav
+.DS_Store
