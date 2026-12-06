@@ -1,14 +1,26 @@
-# Recipe format, version 1
+# JSON 音效配方（版本 1）
 
-UTF-8 JSON: root keys `version` (=1), optional `sample_rate` (44100 default, or 48000), and `cues` (1–32 objects). Each cue: `id` (unique lowercase ASCII slug up to 48 characters), `duration_ms` (20–12000), optional `peak_dbfs` (−3 default, −30 to −1), optional integer `seed` (0–4294967295, default 0), and `layers` (1–12).
+JSON 檔使用 UTF-8。最外層包含 `version`（固定為 `1`）、選填 `sample_rate`（預設 `44100`，也可用 `48000`），以及 `cues`（1–32 個音效）。
 
-Each layer requires `wave`: `sine`, `triangle`, `square`, `saw`, or `noise`; and `duration_ms`. Optional fields:
+每個音效包含：
 
-- `start_ms` (default 0) and `gain` (default 0.65, between 0 and 1). Layer end must fit within cue.
-- `freq_hz` (440 default, 20–9000) and `end_hz` (defaults to start frequency). Logarithmic pitch sweep, phase continuous. Do not supply pitch fields on noise layers; use a filter instead.
-- `attack_ms`, `release_ms` (auto short ramps by default; 0 is allowed for an intentional hard cut); `decay` (0–12, 0 default; applies exponential decay).
-- `filter`: optional object with `type` = `lowpass` or `highpass` and `hz` (30–16000); one-pole, static frequency.
+- `id`：不重複的小寫英數檔名，可用連字號，最多 48 字元。
+- `duration_ms`：20–12,000 毫秒。
+- `peak_dbfs`：選填，預設 `-3`，範圍 `-30` 到 `-1`。
+- `seed`：選填，控制噪音的整數種子，範圍 0–4,294,967,295，預設 0。
+- `layers`：1–12 個聲音層。
 
-Gain is relative per layer; the renderer peak-normalizes the mix per cue, so use different `peak_dbfs` values to make one cue quieter than another. Peak dBFS is not perceived loudness. Read the resulting PCM report and check the intent by ear when possible. To make a sound heavier, try a falling sub tone plus short band-shaped impact noise. For a brighter confirmation, try two short offset pitched layers. A swoosh can use filtered noise and a brief rising sine. Change timing, pitch and density before simply turning a cue up.
+每層必填 `wave`（`sine`、`triangle`、`square`、`saw` 或 `noise`）和 `duration_ms`。可選欄位：
 
-See [examples](examples.json) for one batch. Use `python scripts/render_wav.py references/examples.json --out-dir demo` from the skill directory to render it. Files are mono 16-bit little-endian PCM. This is procedural SFX synthesis, not naturalistic or sampled audio.
+| 欄位 | 用途 |
+| --- | --- |
+| `start_ms`、`gain` | 開始時間預設 0；相對音量預設 0.65，範圍 0–1。整層不能超出音效總長。 |
+| `freq_hz`、`end_hz` | 起始音高預設 440 Hz，結尾預設同起始，兩者範圍 20–9000 Hz。用連續相位做對數掃頻；噪音層不用這兩欄。 |
+| `attack_ms`、`release_ms`、`decay` | 預設有短淡入／淡出，需要硬切時可設 0。衰減強度預設 0，範圍 0–12。 |
+| `filter` | 可指定 `type` 為 `lowpass`（低通）或 `highpass`（高通），`hz` 為 30–16000 Hz。 |
+
+渲染器會按每個音效的 `peak_dbfs` 對齊峰值，它不等於聽感音量。要做重擊，可試下滑低音疊短噪音；確認音適合用兩個錯開的短音；揮動聲可用濾過的噪音疊上滑正弦波。
+
+看[批次範例](examples.json)。在技能目錄執行 `python3 scripts/render_wav.py references/examples.json --out-dir demo`。輸出是單聲道、16-bit PCM WAV。這是程式合成，不是取樣或擬真錄音。
+
+[English](recipe.en.md)
