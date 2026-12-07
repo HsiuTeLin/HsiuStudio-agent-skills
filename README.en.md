@@ -46,3 +46,7 @@ Run the tests with `python3 -m unittest discover -s tests -v`. No Python depende
 Put it under `skills/<category>/<skill-name>/` with a `SKILL.md`; keep required scripts and examples in that folder. Add a row to the catalog and a repeatable test when appropriate.
 
 [繁體中文](README.md) · [MIT License](LICENSE)
+
+## Batch execution optimization
+
+- [batch-execution-optimizer](skills/workflow/batch-execution-optimizer/SKILL.md): General-purpose batching, fixture reuse, throughput measurement and quality control (V1.0.0).
