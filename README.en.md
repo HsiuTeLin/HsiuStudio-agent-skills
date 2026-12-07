@@ -8,9 +8,20 @@ A collection of small skills that give coding agents repeatable, local workflows
 | --- | --- | --- |
 | [text-to-wav](skills/audio/text-to-wav/SKILL.md) | Turns one or more sound descriptions into separate synthesized WAV sound effects. | An agent such as Codex to write the recipe; Python 3.10+ to render it. |
 
+## Workflow
+
+These four [Agent Skills](https://agentskills.io/specification) modes are standalone. Pick one per task.
+
+- [Self-review](skills/workflow/autonomous-self-review/SKILL.md): one agent executes, reviews evidence, and continues.
+- [Independent review](skills/workflow/autonomous-independent-review/SKILL.md): a separate reviewer checks each batch.
+- [Hybrid](skills/workflow/autonomous-hybrid/SKILL.md): self-review for routine work; independent reviews for high-risk work and milestones.
+- [Supervised](skills/workflow/autonomous-supervised/SKILL.md): wait for explicit approval before each new batch.
+
+Each folder includes Traditional Chinese prompts for starting and resuming. These instructions do not create background jobs or grant additional permissions.
+
 ## Install in Codex
 
-Copy the whole `skills/audio/text-to-wav/` folder, not just `SKILL.md`, to `.agents/skills/` in your project or `~/.agents/skills/` for all projects. On Windows, `~` is your user home directory. If the skill does not appear, start a new session. See [OpenAI's installation reference](https://developers.openai.com/api/reference/cli) for the directory conventions.
+Copy the whole skill folder (for example, `skills/workflow/autonomous-hybrid/` or `skills/audio/text-to-wav/`), not just `SKILL.md`, to `.agents/skills/` in your project or `~/.agents/skills/` for all projects. On Windows, `~` is your user home directory. If the skill does not appear, start a new session. See [OpenAI's installation reference](https://developers.openai.com/api/reference/cli) for the directory conventions.
 
 Example request:
 
