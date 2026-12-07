@@ -50,3 +50,7 @@ macOS／Linux 把 `py -3` 換成 `python3`。輸出是單聲道、16-bit PCM WAV
 新增技能時，放在 `skills/<類別>/<技能名稱>/`，例如音效類是 `skills/audio/`。每個技能有自己的 `SKILL.md`，只在有實際技能時開新類別。
 
 [MIT 授權](LICENSE)
+
+## 批次執行最佳化
+
+- [batch-execution-optimizer](skills/workflow/batch-execution-optimizer/SKILL.md)：通用批次分組、測具重用、吞吐量量測及品質控制（V1.0.0）。
