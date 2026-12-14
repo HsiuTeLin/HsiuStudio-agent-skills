@@ -4,6 +4,12 @@
 
 [English](README.en.md)
 
+## 美術（Art）
+
+[direct-illustration](skills/art/direct-illustration/SKILL.md) 協助插畫與遊戲素材審圖、改圖和撰寫提示詞。實際出圖需有繪圖工具。
+
+> 用 $direct-illustration 找出這張關卡圖最有拼貼感的地方，保留路線和格位，只提出地表修改建議。
+
 ## 音效（Audio）
 
 | 技能 | 用途 |

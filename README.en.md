@@ -2,6 +2,12 @@
 
 A collection of small skills that give coding agents repeatable, local workflows.
 
+## Art
+
+[direct-illustration](skills/art/direct-illustration/SKILL.md) guides illustration and game art critiques, edits and prompts while preserving the requested style. Rendering requires an image tool.
+
+> Use $direct-illustration to critique the terrain in this game scene. Preserve the route and grid positions.
+
 ## Audio
 
 | Skill | What it does | Requirements |
