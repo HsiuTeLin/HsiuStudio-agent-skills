@@ -8,6 +8,12 @@ A collection of small skills that give coding agents repeatable, local workflows
 
 > Use $direct-illustration to critique the terrain in this game scene. Preserve the route and grid positions.
 
+## Design
+
+[mobile-game-ui-ux](skills/design/mobile-game-ui-ux/SKILL.md) guides mobile game UI/UX for HUDs, touch controls, menus and flows, game feel, and store/FTUE constraints. Engine-agnostic.
+
+> Use $mobile-game-ui-ux to review this combat HUD for portrait one-thumb play. Call out touch-target and hierarchy issues.
+
 ## Audio
 
 | Skill | What it does | Requirements |
