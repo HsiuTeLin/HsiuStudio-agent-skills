@@ -10,6 +10,12 @@
 
 > 用 $direct-illustration 找出這張關卡圖最有拼貼感的地方，保留路線和格位，只提出地表修改建議。
 
+## 設計（Design）
+
+[mobile-game-ui-ux](skills/design/mobile-game-ui-ux/SKILL.md) 協助設計、檢查或實作手機遊戲介面：HUD、觸控操作、選單與流程、手感與合規要點，不限引擎。
+
+> 用 $mobile-game-ui-ux 檢查這個戰鬥 HUD，直向單手操作，指出觸控和層級問題。
+
 ## 音效（Audio）
 
 | 技能 | 用途 |
